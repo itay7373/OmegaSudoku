@@ -159,6 +159,7 @@ namespace OmegaSudoku.Solver
 
         private bool SolverRec()
         {
+            //fill all the hidden singles 
             var hs = FindHiddenSingle();
             if (hs.num > 0)
             {
@@ -313,9 +314,8 @@ namespace OmegaSudoku.Solver
                     {
                         counter = 0;
                         //find the start index of each box in the board (the top right cell in each box) 
-                        int boxStartIndex = (i * boxSize + (i / boxSize) * boxSize / size + (i / boxSize) * size * 2);
-                        int boxCStartIndex = boxStartIndex % size;
-                        int boxRStrartIndex = boxStartIndex / size;
+                        int boxRStrartIndex = (i / boxSize) * boxSize; 
+                        int boxCStartIndex = (i % boxSize) * boxSize;
                         for (int r = 0; r < boxSize; r++)
                         {
                             for (int c = 0; c < boxSize; c++)

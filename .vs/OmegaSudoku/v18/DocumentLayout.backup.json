@@ -7,12 +7,24 @@
       "RelativeMoniker": "D:0:0:{1CAFB872-7E72-4C37-BD89-9D6EAB7C922B}|OmegaSudoku\\OmegaSudoku.csproj|solutionrelative:omegasudoku\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1CAFB872-7E72-4C37-BD89-9D6EAB7C922B}|OmegaSudoku\\OmegaSudoku.csproj|d:\\itay\\omega\\omegasudoku\\omegasudoku\\boardverify\\boardverifier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1CAFB872-7E72-4C37-BD89-9D6EAB7C922B}|OmegaSudoku\\OmegaSudoku.csproj|solutionrelative:omegasudoku\\boardverify\\boardverifier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{1CAFB872-7E72-4C37-BD89-9D6EAB7C922B}|OmegaSudoku\\OmegaSudoku.csproj|d:\\itay\\omega\\omegasudoku\\omegasudoku\\solver\\sudokusolver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1CAFB872-7E72-4C37-BD89-9D6EAB7C922B}|OmegaSudoku\\OmegaSudoku.csproj|solutionrelative:omegasudoku\\solver\\sudokusolver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1CAFB872-7E72-4C37-BD89-9D6EAB7C922B}|OmegaSudoku\\OmegaSudoku.csproj|d:\\itay\\omega\\omegasudoku\\omegasudoku\\exceptions\\identicalnumbersrowexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1CAFB872-7E72-4C37-BD89-9D6EAB7C922B}|OmegaSudoku\\OmegaSudoku.csproj|solutionrelative:omegasudoku\\exceptions\\identicalnumbersrowexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{CACF9B83-D225-4B3C-9FB1-71894C672E10}|OmegaSudoku.Tests.Unit\\OmegaSudoku.Tests.Unit.csproj|d:\\itay\\omega\\omegasudoku\\omegasudoku.tests.unit\\sudokusolvertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{CACF9B83-D225-4B3C-9FB1-71894C672E10}|OmegaSudoku.Tests.Unit\\OmegaSudoku.Tests.Unit.csproj|solutionrelative:omegasudoku.tests.unit\\sudokusolvertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1CAFB872-7E72-4C37-BD89-9D6EAB7C922B}|OmegaSudoku\\OmegaSudoku.csproj|d:\\itay\\omega\\omegasudoku\\omegasudoku\\exceptions\\unsolvableboardexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1CAFB872-7E72-4C37-BD89-9D6EAB7C922B}|OmegaSudoku\\OmegaSudoku.csproj|solutionrelative:omegasudoku\\exceptions\\unsolvableboardexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1CAFB872-7E72-4C37-BD89-9D6EAB7C922B}|OmegaSudoku\\OmegaSudoku.csproj|d:\\itay\\omega\\omegasudoku\\omegasudoku\\exceptions\\invalidboardsizeexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1CAFB872-7E72-4C37-BD89-9D6EAB7C922B}|OmegaSudoku\\OmegaSudoku.csproj|solutionrelative:omegasudoku\\exceptions\\invalidboardsizeexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{1CAFB872-7E72-4C37-BD89-9D6EAB7C922B}|OmegaSudoku\\OmegaSudoku.csproj|d:\\itay\\omega\\omegasudoku\\omegasudoku\\exceptions\\invalidvaluesexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -23,24 +35,12 @@
       "RelativeMoniker": "D:0:0:{1CAFB872-7E72-4C37-BD89-9D6EAB7C922B}|OmegaSudoku\\OmegaSudoku.csproj|solutionrelative:omegasudoku\\io\\ui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1CAFB872-7E72-4C37-BD89-9D6EAB7C922B}|OmegaSudoku\\OmegaSudoku.csproj|d:\\itay\\omega\\omegasudoku\\omegasudoku\\solver\\sudokusolver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1CAFB872-7E72-4C37-BD89-9D6EAB7C922B}|OmegaSudoku\\OmegaSudoku.csproj|solutionrelative:omegasudoku\\solver\\sudokusolver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{1CAFB872-7E72-4C37-BD89-9D6EAB7C922B}|OmegaSudoku\\OmegaSudoku.csproj|d:\\itay\\omega\\omegasudoku\\omegasudoku\\boardverify\\boardverifier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1CAFB872-7E72-4C37-BD89-9D6EAB7C922B}|OmegaSudoku\\OmegaSudoku.csproj|solutionrelative:omegasudoku\\boardverify\\boardverifier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{1CAFB872-7E72-4C37-BD89-9D6EAB7C922B}|OmegaSudoku\\OmegaSudoku.csproj|d:\\itay\\omega\\omegasudoku\\omegasudoku\\exceptions\\identicalnumbersboxexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{1CAFB872-7E72-4C37-BD89-9D6EAB7C922B}|OmegaSudoku\\OmegaSudoku.csproj|solutionrelative:omegasudoku\\exceptions\\identicalnumbersboxexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1CAFB872-7E72-4C37-BD89-9D6EAB7C922B}|OmegaSudoku\\OmegaSudoku.csproj|d:\\itay\\omega\\omegasudoku\\omegasudoku\\exceptions\\identicalnumbersrowexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1CAFB872-7E72-4C37-BD89-9D6EAB7C922B}|OmegaSudoku\\OmegaSudoku.csproj|solutionrelative:omegasudoku\\exceptions\\identicalnumbersrowexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1CAFB872-7E72-4C37-BD89-9D6EAB7C922B}|OmegaSudoku\\OmegaSudoku.csproj|d:\\itay\\omega\\omegasudoku\\omegasudoku\\exceptions\\unsolvableboardexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1CAFB872-7E72-4C37-BD89-9D6EAB7C922B}|OmegaSudoku\\OmegaSudoku.csproj|solutionrelative:omegasudoku\\exceptions\\unsolvableboardexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1CAFB872-7E72-4C37-BD89-9D6EAB7C922B}|OmegaSudoku\\OmegaSudoku.csproj|d:\\itay\\omega\\omegasudoku\\omegasudoku\\exceptions\\invalidboardsizeexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1CAFB872-7E72-4C37-BD89-9D6EAB7C922B}|OmegaSudoku\\OmegaSudoku.csproj|solutionrelative:omegasudoku\\exceptions\\invalidboardsizeexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{1CAFB872-7E72-4C37-BD89-9D6EAB7C922B}|OmegaSudoku\\OmegaSudoku.csproj|d:\\itay\\omega\\omegasudoku\\omegasudoku\\exceptions\\identicalnumberscolumnexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -58,8 +58,36 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 1,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SudokuSolver.cs",
+              "DocumentMoniker": "D:\\itay\\Omega\\OmegaSudoku\\OmegaSudoku\\Solver\\SudokuSolver.cs",
+              "RelativeDocumentMoniker": "OmegaSudoku\\Solver\\SudokuSolver.cs",
+              "ToolTip": "D:\\itay\\Omega\\OmegaSudoku\\OmegaSudoku\\Solver\\SudokuSolver.cs",
+              "RelativeToolTip": "OmegaSudoku\\Solver\\SudokuSolver.cs",
+              "ViewState": "AgIAACsBAAAAAAAAAAAkwDwBAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T20:44:55.997Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\itay\\Omega\\OmegaSudoku\\OmegaSudoku\\Program.cs",
+              "RelativeDocumentMoniker": "OmegaSudoku\\Program.cs",
+              "ToolTip": "D:\\itay\\Omega\\OmegaSudoku\\OmegaSudoku\\Program.cs*",
+              "RelativeToolTip": "OmegaSudoku\\Program.cs*",
+              "ViewState": "AgIAAAYAAAAAAAAAAADwvxkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T20:15:14.652Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
@@ -74,70 +102,32 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Program.cs",
-              "DocumentMoniker": "D:\\itay\\Omega\\OmegaSudoku\\OmegaSudoku\\Program.cs",
-              "RelativeDocumentMoniker": "OmegaSudoku\\Program.cs",
-              "ToolTip": "D:\\itay\\Omega\\OmegaSudoku\\OmegaSudoku\\Program.cs",
-              "RelativeToolTip": "OmegaSudoku\\Program.cs",
-              "ViewState": "AgIAABYAAAAAAAAAAAAgwCYAAABfAAAAAAAAAA==",
+              "DocumentIndex": 4,
+              "Title": "UnsolvableBoardException.cs",
+              "DocumentMoniker": "D:\\itay\\Omega\\OmegaSudoku\\OmegaSudoku\\Exceptions\\UnsolvableBoardException.cs",
+              "RelativeDocumentMoniker": "OmegaSudoku\\Exceptions\\UnsolvableBoardException.cs",
+              "ToolTip": "D:\\itay\\Omega\\OmegaSudoku\\OmegaSudoku\\Exceptions\\UnsolvableBoardException.cs",
+              "RelativeToolTip": "OmegaSudoku\\Exceptions\\UnsolvableBoardException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-03T20:15:14.652Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "SudokuSolverTests.cs",
-              "DocumentMoniker": "D:\\itay\\Omega\\OmegaSudoku\\OmegaSudoku.Tests.Unit\\SudokuSolverTests.cs",
-              "RelativeDocumentMoniker": "OmegaSudoku.Tests.Unit\\SudokuSolverTests.cs",
-              "ToolTip": "D:\\itay\\Omega\\OmegaSudoku\\OmegaSudoku.Tests.Unit\\SudokuSolverTests.cs",
-              "RelativeToolTip": "OmegaSudoku.Tests.Unit\\SudokuSolverTests.cs",
-              "ViewState": "AgIAABAAAAAAAAAAAAAgwCYAAAA3AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-03T20:15:13.234Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "IdenticalNumbersBoxException.cs",
-              "DocumentMoniker": "D:\\itay\\Omega\\OmegaSudoku\\OmegaSudoku\\Exceptions\\IdenticalNumbersBoxException.cs",
-              "RelativeDocumentMoniker": "OmegaSudoku\\Exceptions\\IdenticalNumbersBoxException.cs",
-              "ToolTip": "D:\\itay\\Omega\\OmegaSudoku\\OmegaSudoku\\Exceptions\\IdenticalNumbersBoxException.cs",
-              "RelativeToolTip": "OmegaSudoku\\Exceptions\\IdenticalNumbersBoxException.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAtAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-03T19:55:49.674Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "SudokuSolver.cs",
-              "DocumentMoniker": "D:\\itay\\Omega\\OmegaSudoku\\OmegaSudoku\\Solver\\SudokuSolver.cs",
-              "RelativeDocumentMoniker": "OmegaSudoku\\Solver\\SudokuSolver.cs",
-              "ToolTip": "D:\\itay\\Omega\\OmegaSudoku\\OmegaSudoku\\Solver\\SudokuSolver.cs",
-              "RelativeToolTip": "OmegaSudoku\\Solver\\SudokuSolver.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAZAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-02T20:44:55.997Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "InvalidValuesException.cs",
-              "DocumentMoniker": "D:\\itay\\Omega\\OmegaSudoku\\OmegaSudoku\\Exceptions\\InvalidValuesException.cs",
-              "RelativeDocumentMoniker": "OmegaSudoku\\Exceptions\\InvalidValuesException.cs",
-              "ToolTip": "D:\\itay\\Omega\\OmegaSudoku\\OmegaSudoku\\Exceptions\\InvalidValuesException.cs",
-              "RelativeToolTip": "OmegaSudoku\\Exceptions\\InvalidValuesException.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-03T19:53:18.664Z",
+              "WhenOpened": "2026-02-03T19:48:51.161Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 7,
+              "Title": "UI.cs",
+              "DocumentMoniker": "D:\\itay\\Omega\\OmegaSudoku\\OmegaSudoku\\IO\\UI.cs",
+              "RelativeDocumentMoniker": "OmegaSudoku\\IO\\UI.cs",
+              "ToolTip": "D:\\itay\\Omega\\OmegaSudoku\\OmegaSudoku\\IO\\UI.cs",
+              "RelativeToolTip": "OmegaSudoku\\IO\\UI.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T10:39:20.764Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "IdenticalNumbersRowException.cs",
               "DocumentMoniker": "D:\\itay\\Omega\\OmegaSudoku\\OmegaSudoku\\Exceptions\\IdenticalNumbersRowException.cs",
               "RelativeDocumentMoniker": "OmegaSudoku\\Exceptions\\IdenticalNumbersRowException.cs",
@@ -145,11 +135,12 @@
               "RelativeToolTip": "OmegaSudoku\\Exceptions\\IdenticalNumbersRowException.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-03T19:50:30.34Z"
+              "WhenOpened": "2026-02-03T19:50:30.34Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 5,
               "Title": "InvalidBoardSizeException.cs",
               "DocumentMoniker": "D:\\itay\\Omega\\OmegaSudoku\\OmegaSudoku\\Exceptions\\InvalidBoardSizeException.cs",
               "RelativeDocumentMoniker": "OmegaSudoku\\Exceptions\\InvalidBoardSizeException.cs",
@@ -161,7 +152,32 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 3,
+              "Title": "SudokuSolverTests.cs",
+              "DocumentMoniker": "D:\\itay\\Omega\\OmegaSudoku\\OmegaSudoku.Tests.Unit\\SudokuSolverTests.cs",
+              "RelativeDocumentMoniker": "OmegaSudoku.Tests.Unit\\SudokuSolverTests.cs",
+              "ToolTip": "D:\\itay\\Omega\\OmegaSudoku\\OmegaSudoku.Tests.Unit\\SudokuSolverTests.cs",
+              "RelativeToolTip": "OmegaSudoku.Tests.Unit\\SudokuSolverTests.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAEIAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T20:15:13.234Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "InvalidValuesException.cs",
+              "DocumentMoniker": "D:\\itay\\Omega\\OmegaSudoku\\OmegaSudoku\\Exceptions\\InvalidValuesException.cs",
+              "RelativeDocumentMoniker": "OmegaSudoku\\Exceptions\\InvalidValuesException.cs",
+              "ToolTip": "D:\\itay\\Omega\\OmegaSudoku\\OmegaSudoku\\Exceptions\\InvalidValuesException.cs",
+              "RelativeToolTip": "OmegaSudoku\\Exceptions\\InvalidValuesException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T19:53:18.664Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
               "Title": "BoardVerifier.cs",
               "DocumentMoniker": "D:\\itay\\Omega\\OmegaSudoku\\OmegaSudoku\\BoardVerify\\BoardVerifier.cs",
               "RelativeDocumentMoniker": "OmegaSudoku\\BoardVerify\\BoardVerifier.cs",
@@ -169,33 +185,19 @@
               "RelativeToolTip": "OmegaSudoku\\BoardVerify\\BoardVerifier.cs",
               "ViewState": "AgIAAAoAAAAAAAAAAAAiwCIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-03T17:57:15.631Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-03T17:57:15.631Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "UI.cs",
-              "DocumentMoniker": "D:\\itay\\Omega\\OmegaSudoku\\OmegaSudoku\\IO\\UI.cs",
-              "RelativeDocumentMoniker": "OmegaSudoku\\IO\\UI.cs",
-              "ToolTip": "D:\\itay\\Omega\\OmegaSudoku\\OmegaSudoku\\IO\\UI.cs",
-              "RelativeToolTip": "OmegaSudoku\\IO\\UI.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 9,
+              "Title": "IdenticalNumbersBoxException.cs",
+              "DocumentMoniker": "D:\\itay\\Omega\\OmegaSudoku\\OmegaSudoku\\Exceptions\\IdenticalNumbersBoxException.cs",
+              "RelativeDocumentMoniker": "OmegaSudoku\\Exceptions\\IdenticalNumbersBoxException.cs",
+              "ToolTip": "D:\\itay\\Omega\\OmegaSudoku\\OmegaSudoku\\Exceptions\\IdenticalNumbersBoxException.cs",
+              "RelativeToolTip": "OmegaSudoku\\Exceptions\\IdenticalNumbersBoxException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAtAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-04T10:39:20.764Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "UnsolvableBoardException.cs",
-              "DocumentMoniker": "D:\\itay\\Omega\\OmegaSudoku\\OmegaSudoku\\Exceptions\\UnsolvableBoardException.cs",
-              "RelativeDocumentMoniker": "OmegaSudoku\\Exceptions\\UnsolvableBoardException.cs",
-              "ToolTip": "D:\\itay\\Omega\\OmegaSudoku\\OmegaSudoku\\Exceptions\\UnsolvableBoardException.cs",
-              "RelativeToolTip": "OmegaSudoku\\Exceptions\\UnsolvableBoardException.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-03T19:48:51.161Z"
+              "WhenOpened": "2026-02-03T19:55:49.674Z"
             },
             {
               "$type": "Document",

@@ -1,0 +1,11 @@
+﻿  src.c
+D:\itay\Omega\OmegaSudoku\OmegaSudoku\Tests\Project1\Project1\src.c(11,9): warning C4477: 'printf' : format string '%d' requires an argument of type 'int', but variadic argument 1 has type '__int64'
+      D:\itay\Omega\OmegaSudoku\OmegaSudoku\Tests\Project1\Project1\src.c(11,9):
+      consider using '%lld' in the format string
+      D:\itay\Omega\OmegaSudoku\OmegaSudoku\Tests\Project1\Project1\src.c(11,9):
+      consider using '%Id' in the format string
+      D:\itay\Omega\OmegaSudoku\OmegaSudoku\Tests\Project1\Project1\src.c(11,9):
+      consider using '%I64d' in the format string
+  
+D:\itay\Omega\OmegaSudoku\OmegaSudoku\Tests\Project1\Project1\src.c(15,2): error C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\itay\Omega\OmegaSudoku\OmegaSudoku\Tests\Project1\Project1\src.c(7,6): warning C4101: 'i': unreferenced local variable

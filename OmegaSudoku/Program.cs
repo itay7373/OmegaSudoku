@@ -5,6 +5,7 @@ using System.Diagnostics;
 using System.IO;
 using System.Linq;
 using System.Numerics;
+using static System.Runtime.InteropServices.JavaScript.JSType;
 
 
 namespace OmegaSudoku
@@ -13,6 +14,12 @@ namespace OmegaSudoku
     {
         static void Main(string[] args)
         {
+            //diable ctrl+c 
+            Console.CancelKeyPress += (s, e) =>
+            {
+                e.Cancel = true; 
+            };
+
             while (true)
             {
                 UI.Start();
