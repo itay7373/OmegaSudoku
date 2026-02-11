@@ -313,7 +313,7 @@ namespace OmegaSudoku.Solver
                     if ((box[i] & mask) == 0)
                     {
                         counter = 0;
-                        //find the start index of each box in the board (the top right cell in each box) 
+                        //find the start index of each box in the board (the top left cell in each box) 
                         int boxRStrartIndex = (i / boxSize) * boxSize; 
                         int boxCStartIndex = (i % boxSize) * boxSize;
                         for (int r = 0; r < boxSize; r++)
